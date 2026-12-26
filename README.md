@@ -1,0 +1,3 @@
+# Freeocr Pro
+
+Windows reference.
