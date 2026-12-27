@@ -62,3 +62,4 @@ Set your output format and language in the batch properties before the first run
 Freeocr Pro is a Windows application for optical character recognition. Windows is a trademark of Microsoft Corporation. Other product names mentioned are the property of their respective owners.
 
 <!-- m:8636197add -->
+
